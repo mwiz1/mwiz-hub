@@ -6,7 +6,7 @@
 
 <p align="center">كل اللي يحتاجه جهازك في مكان واحد. مجاني، وبلا إعلانات، وبلا تسجيل.</p>
 
-<p align="center"><b><a href="https://github.com/mwiz1/mwiz-hub/releases/latest/download/MWIZ-Hub-Setup.exe">نزّل MWIZ Hub</a></b><br>Windows 10 و11 (64-bit)</p>
+<p align="center"><b><a href="https://github.com/mwiz1/mwiz-hub/releases/latest/download/MWIZ-Hub-Setup.exe">نزّل MWIZ Hub</a></b><br><span dir="ltr">Windows 10 / 11 (64-bit)</span></p>
 
 ![الرئيسية](docs/home.png)
 
@@ -84,3 +84,7 @@ Get-FileHash "$HOME\Downloads\MWIZ-Hub-Setup.exe"
 البرنامج مجاني، وهذه الصفحة للتنزيل والتحديث، والكود غير منشور. وداخله برامج مفتوحة لأصحابها، منها FFmpeg ‏(GPL-3.0) وQt ‏(LGPL-3.0) وyt-dlp وDeno. الأسماء والنصوص وروابط المصادر كلها في مجلد `licenses` جنب البرنامج، وفي [صفحة التراخيص](licenses/README.txt).
 
 </div>
+
+---
+
+**In English:** MWIZ Hub is a free all-in-one Windows app with an Arabic interface: downloads, file conversion, game clips, soundboard and mixer, PC care, and prayer times. No account, no ads, no tracking. Updates are signed. Third-party licenses are in [licenses](licenses/README.txt).
